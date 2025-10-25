@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temple Run Mini</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="hud">
+        <h1>Temple Run Mini</h1>
+        <div class="stats">
+          <div class="stat"><span>Score:</span><strong id="score">0</strong></div>
+          <div class="stat"><span>High:</span><strong id="high-score">0</strong></div>
+          <div class="stat"><span>Speed:</span><strong id="speed">1x</strong></div>
+        </div>
+        <div class="instructions">
+          <span>← → to switch lanes • Space to jump</span>
+        </div>
+      </header>
+      <main class="game-wrapper">
+        <canvas id="game-canvas" width="400" height="600"></canvas>
+        <div class="modal hidden" id="game-over">
+          <h2>Game Over</h2>
+          <p class="final-score">Score: <span id="final-score">0</span></p>
+          <button id="restart-btn">Run Again</button>
+        </div>
+        <div class="modal hidden" id="start-screen">
+          <h2>Temple Run Mini</h2>
+          <p>Dodge the obstacles and survive as long as you can.</p>
+          <button id="start-btn">Start Running</button>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
